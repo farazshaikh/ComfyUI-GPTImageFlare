@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-gptimageflare"
+description = "ComfyUI custom nodes for OpenAI GPT Image 2.6 / 2.5 Flare supporting both direct OpenAI API (BYOK) and Comfy Router."
+version = "0.1.0"
+license = {text = "MIT"}
+dependencies = ["requests>=2.31.0", "Pillow>=10.0.0", "numpy>=1.24.0"]
+
+[project.urls]
+Repository = "https://github.com/farazshaikh/ComfyUI-GPTImageFlare"
+
+[tool.comfy]
+PublisherId = "farazshaikh"
+DisplayName = "ComfyUI-GPTImageFlare"
+Icon = ""
